@@ -1,13 +1,12 @@
 # Dr. Adewole Olagoke
 
-Data scientist with a doctorate in quantitative ecology and ecological
+Data Scientist & Data Analyst with a doctorate in quantitative ecology and ecological
 modelling, and over ten years of statistical modelling, machine learning,
 time-series analysis and uncertainty analysis, in Python, R and SQL. I coordinated data harmonisation and quality assurance across an EU
 consortium of 19 partners in 10 countries, and now build tested, documented
 data products with dbt, DuckDB and Databricks.
 
-Open to data science, analytics engineering and environmental data
-roles in Germany, from January 2027.
+Open to data science, data analyst, and analytics engineering roles in Germany, ideally in agriculture, energy, climate or sustainability.
 
 ## Projects
 
